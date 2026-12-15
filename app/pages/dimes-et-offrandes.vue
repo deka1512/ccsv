@@ -3,10 +3,10 @@ const facebookUrl = 'https://web.facebook.com/communautechretiennesouffledevie'
 const homeUrl = '/'
 
 const paymentMethods = [
-  { name: 'M-Pesa', network: 'Vodacom', mark: 'M', tone: 'bg-emerald-700' },
-  { name: 'Airtel Money', network: 'Airtel', mark: 'A', tone: 'bg-red-600' },
-  { name: 'Orange Money', network: 'Orange', mark: 'O', tone: 'bg-orange-500' },
-  { name: 'Afrimoney', network: 'Africell', mark: 'Af', tone: 'bg-blue-700' }
+  { name: 'M-Pesa', network: 'Vodacom', mark: 'M', tone: 'bg-emerald-700', number: '+243 000 000 001' },
+  { name: 'Airtel Money', network: 'Airtel', mark: 'A', tone: 'bg-red-600', number: '+243 000 000 002' },
+  { name: 'Orange Money', network: 'Orange', mark: 'O', tone: 'bg-orange-500', number: '+243 000 000 003' },
+  { name: 'Afrimoney', network: 'Africell', mark: 'Af', tone: 'bg-blue-700', number: '+243 000 000 004' }
 ]
 
 useSeoMeta({
@@ -99,7 +99,7 @@ useSeoMeta({
             <span class="eyebrow">Contribuer depuis la RDC</span>
             <h2 class="section-title mt-4">Le Mobile Money, simplement et en toute prudence.</h2>
             <p class="section-lead mt-5">
-              À Kinshasa, les portefeuilles mobiles facilitent les transferts et les paiements au quotidien. La CCSV prévoit de recevoir les contributions par les réseaux Mobile Money utilisés en RDC, dès validation de ses coordonnées officielles de collecte.
+              À Kinshasa, les portefeuilles mobiles facilitent les transferts et les paiements au quotidien. Pour cette maquette, les numéros ci-dessous sont fictifs et servent uniquement à illustrer la présentation des moyens de contribution.
             </p>
           </div>
 
@@ -112,7 +112,8 @@ useSeoMeta({
                   <p class="text-xs text-[#687386]">{{ method.network }}</p>
                 </div>
               </div>
-              <p class="mt-5 text-sm leading-6 text-[#687386]">Coordonnées officielles à confirmer auprès du secrétariat de l’Église.</p>
+              <p class="mt-5 font-display text-lg font-extrabold tracking-wide text-[#172B4D]">{{ method.number }}</p>
+              <span class="mt-2 inline-flex rounded-full bg-amber-100 px-2.5 py-1 text-[.65rem] font-extrabold uppercase tracking-wider text-amber-800">Numéro fictif · Démonstration</span>
             </article>
           </div>
 
@@ -122,8 +123,8 @@ useSeoMeta({
               <div>
                 <h3 class="font-display text-xl font-bold text-[#172B4D]">Avant d’effectuer un transfert</h3>
                 <ul class="mt-4 space-y-3 text-sm leading-7 text-[#687386]">
-                  <li>• Demandez au secrétariat le numéro de collecte officiel correspondant à votre réseau.</li>
-                  <li>• Vérifiez que le nom du bénéficiaire est bien celui communiqué officiellement par l’Église avant de confirmer l’opération.</li>
+                  <li>• Les numéros affichés sur cette maquette sont des exemples fictifs : ne faites aucun transfert vers ces coordonnées.</li>
+                  <li>• Avant toute contribution réelle, demandez au secrétariat les coordonnées officielles et vérifiez le nom du bénéficiaire.</li>
                   <li>• Conservez le message de confirmation de votre transaction et demandez un accusé de réception si nécessaire.</li>
                   <li>• Ne communiquez jamais votre code PIN, votre mot de passe ou un code OTP à qui que ce soit.</li>
                 </ul>
@@ -134,7 +135,7 @@ useSeoMeta({
           <div class="mt-8 flex flex-col items-start justify-between gap-5 bg-[#172B4D] p-7 text-white sm:flex-row sm:items-center sm:p-9">
             <div class="max-w-xl">
               <h3 class="font-display text-xl font-bold text-white">Besoin des coordonnées de paiement ?</h3>
-              <p class="mt-2 text-sm leading-7 text-white/75">Écrivez à la communauté pour obtenir les informations de collecte confirmées. Ne faites aucun transfert vers un numéro trouvé dans un commentaire ou une publication non vérifiée.</p>
+              <p class="mt-2 text-sm leading-7 text-white/75">Les numéros de cette page sont uniquement des exemples visuels. Contactez le secrétariat pour obtenir les vraies coordonnées avant tout transfert.</p>
             </div>
             <UButton :href="facebookUrl" target="_blank" rel="noopener noreferrer" size="lg" class="shrink-0 !bg-[#C49A52] !font-bold !text-[#172B4D] hover:!bg-[#D6B271]" trailing-icon="i-lucide-arrow-up-right">
               Contacter la CCSV
