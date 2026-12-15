@@ -1,0 +1,45 @@
+name: Nuxt CI
+
+on:
+  push:
+    branches:
+      - main
+      - feature/nuxt-foundation
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nuxt-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Install and generate static site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Generate static website
+        run: npm run generate
+
+      - name: Upload generated website
+        uses: actions/upload-artifact@v4
+        with:
+          name: ccsv-static-site
+          path: .output/public/
+          if-no-files-found: error
+          retention-days: 7
