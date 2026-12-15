@@ -4,7 +4,8 @@ const navigation = [
   { label: 'Notre Église', href: '#eglise' },
   { label: 'Leadership', href: '#leadership' },
   { label: 'Ministères', href: '#ministeres' },
-  { label: 'Médias', href: '#medias' }
+  { label: 'Médias', href: '#medias' },
+  { label: 'Dîmes & offrandes', href: '/dimes-et-offrandes' }
 ]
 
 const ministries = [
@@ -35,17 +36,17 @@ const pillars = [
   {
     number: '01',
     title: 'Gagner les âmes',
-    description: 'Partager l’Évangile de Jésus-Christ et conduire chacun à découvrir une relation vivante avec Dieu.'
+    description: 'Annoncer Jésus-Christ avec amour, ici à Kinshasa et partout où Dieu nous envoie, afin que chacun puisse découvrir une relation vivante avec Lui.'
   },
   {
     number: '02',
     title: 'Réussir sa vie',
-    description: 'Encourager la croissance spirituelle, personnelle et familiale afin que chacun développe son potentiel.'
+    description: 'Fortifier les personnes et les familles par la Parole, la prière et des repères chrétiens pour avancer avec foi dans les réalités de chaque jour.'
   },
   {
     number: '03',
     title: 'Être utile aux autres',
-    description: 'Cultiver le service, la solidarité et un impact positif au sein de notre société.'
+    description: 'Mettre notre foi en pratique par le service, l’entraide et des gestes concrets qui font du bien à nos proches et à notre communauté.'
   }
 ]
 
@@ -167,7 +168,7 @@ useSeoMeta({
               <span class="text-[#E3BC78]">Une foi vivante.</span>
             </h1>
             <p class="mt-7 max-w-2xl text-lg leading-8 text-white/85 sm:text-xl">
-              Parler de Jésus-Christ et gagner les âmes. Une communauté engagée dans la foi, la croissance spirituelle et le service des autres.
+              À Kinshasa, au cœur de nos quartiers et de nos familles, nous annonçons Jésus-Christ. Nous voulons voir des vies affermies dans la foi, des foyers fortifiés et une communauté qui sert son prochain.
             </p>
             <div class="mt-9 flex flex-wrap gap-3">
               <UButton href="#eglise" size="xl" color="primary" class="!bg-[#C49A52] !font-bold !text-[#172B4D] hover:!bg-[#D6B271]" trailing-icon="i-lucide-arrow-up-right">
@@ -177,6 +178,7 @@ useSeoMeta({
                 Nous rendre visite
               </UButton>
             </div>
+            <UButton href="/dimes-et-offrandes" size="xl" color="neutral" variant="outline" class="!border-[#E6C78E]/70 !text-[#E6C78E] hover:!bg-[#E6C78E] hover:!text-[#172B4D]">Dîmes & offrandes</UButton>
             <p class="mt-14 border-l-2 border-[#C49A52] pl-4 text-sm italic text-white/75">
               « Gagner les âmes, réussir sa vie et être utile aux autres. »
             </p>
@@ -203,10 +205,10 @@ useSeoMeta({
             <span class="eyebrow">Qui sommes-nous ?</span>
             <h2 class="section-title mt-4">Une communauté portée par une vision.</h2>
             <p class="section-lead mt-6">
-              La Communauté Chrétienne Souffle de Vie est une communauté chrétienne établie à Kinshasa, animée par la volonté de faire connaître Jésus-Christ et d’accompagner chacun dans sa croissance spirituelle.
+              La Communauté Chrétienne Souffle de Vie est une famille de foi établie à Kinshasa. Dans nos réalités quotidiennes — au sein des familles, dans les quartiers, à l’école, au travail et dans la société — nous voulons faire connaître Jésus-Christ et accompagner chacun dans sa marche avec Dieu.
             </p>
             <p class="section-lead mt-4">
-              Nous croyons en une foi qui transforme les vies, construit les familles et pousse chacun à devenir utile à la société.
+              Nous croyons en une foi vivante qui se voit aussi dans nos actes : aimer son prochain, soutenir les familles, encourager la jeunesse, traverser les épreuves avec espérance et servir avec intégrité.
             </p>
             <div class="gold-rule mt-7" />
             <p class="mt-5 font-display font-bold text-[#172B4D]">Une foi qui inspire. Une vie qui porte du fruit.</p>
@@ -248,7 +250,7 @@ useSeoMeta({
             <span class="eyebrow">La vie de l’Église</span>
             <h2 class="section-title mt-4">Grandir, servir et célébrer ensemble.</h2>
             <p class="section-lead mt-5">
-              Des espaces de communion et de service pour accompagner chacun dans son parcours de foi.
+              À travers la louange, l’enseignement biblique et la communion fraternelle, nous avançons ensemble. Chacun est accueilli et encouragé à prendre sa place dans la vie de l’Église.
             </p>
           </div>
           <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -334,6 +336,17 @@ useSeoMeta({
         </div>
       </section>
 
+      <section class="section-space bg-[#172B4D] text-white">
+        <div class="container-site grid items-center gap-8 lg:grid-cols-[1fr_auto]">
+          <div class="max-w-2xl">
+            <span class="eyebrow">Générosité & engagement</span>
+            <h2 class="mt-4 font-display text-3xl font-extrabold tracking-[-.04em] text-white sm:text-4xl">Faisons avancer l’œuvre avec un cœur reconnaissant.</h2>
+            <p class="mt-4 leading-8 text-white/75">Les dîmes, les offrandes et les dons sont des actes de foi et de reconnaissance. Découvrez les repères bibliques et les moyens de contribution adaptés à la RDC.</p>
+          </div>
+          <UButton href="/dimes-et-offrandes" size="xl" class="!bg-[#C49A52] !font-bold !text-[#172B4D] hover:!bg-[#D6B271]" trailing-icon="i-lucide-arrow-up-right">Découvrir comment donner</UButton>
+        </div>
+      </section>
+
       <section id="contact" class="section-space">
         <div class="container-site grid gap-12 lg:grid-cols-2 lg:gap-20">
           <div>
@@ -399,7 +412,7 @@ useSeoMeta({
           <div>
             <div class="font-display text-lg font-extrabold tracking-wide text-white">SOUFFLE DE VIE</div>
             <p class="mt-4 max-w-sm text-sm leading-7">
-              Parler de Jésus-Christ et gagner les âmes. Une communauté engagée pour la foi, la croissance et le service.
+              Parler de Jésus-Christ et gagner les âmes. Une famille de foi à Kinshasa : nous célébrons Jésus-Christ, grandissons dans sa Parole et apprenons à nous soutenir les uns les autres.
             </p>
           </div>
           <div>
